@@ -19,7 +19,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
   <div class="success-card">
     <div class="checkmark">✓</div>
     <h2>Login Successful</h2>
-    <p>Welcome back, <strong><?php echo $username; ?></strong></p>
+    <p>Welcome back, mr <strong><?php echo $username; ?></strong></p>
     <a href="index.html">Logout</a>
   </div>
 
